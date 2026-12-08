@@ -17,7 +17,8 @@ A Dynamic Island experience for Windows 10 & 11 with a companion Android app for
 ## Installation
 
 ### 1. Windows App (`DyIsland.msix`)
-1. Double-click **`DyIsland.cer`** → **Install Certificate...** → **Local Machine** → **Place all certificates in the following store** → **Trusted Root Certification Authorities**.
+1. Double-click **`DyIsland.cer`** → **Install Certificate...** → **Local Machine** → **Place all certificates in the following store** → **Trusted People**.
+   - Verify SHA-1 thumbprint before trusting: `B17D9B58EB2702647826B1010C628752BE61F7C7`
 2. Double-click **`DyIsland.msix`** and click **Install**.
 3. Launch **DyIsland** from the Start Menu.
 
