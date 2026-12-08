@@ -38,6 +38,8 @@ A Dynamic Island experience for Windows 10 & 11 with a companion Android app for
 - **Real-Time Toasts**: Mirrors Windows notifications, Bluetooth connections, hardware status, and screenshot alerts directly in the notch.
 
 ![Idle Notch over Spotify](screenshots/01-idle-spotify.jpg)
+![Idle Notch with Winter Snow and Unread Badge](screenshots/16-idle-winter-snow.png)
+![Clean Idle Notch with Clock and Phone Battery](screenshots/17-idle-clean.png)
 ![Idle Notch with Synced Lyrics and Phone Battery](screenshots/03-idle-lyrics-battery.png)
 ![Live Notification Toast](screenshots/02-notification-toast.png)
 
