@@ -9,7 +9,7 @@ A Dynamic Island experience for Windows 10 & 11 with a companion Android app for
 | File | Description |
 |---|---|
 | `DyIsland.msix` | Windows 10 / 11 installer package (`x64`) |
-| `DyIslandDev.cer` | Signing certificate required before installing the MSIX |
+| `DyIsland.cer` | Signing certificate required before installing the MSIX |
 | `DyIslandCompanion.apk` | Android companion app for Phone Sync |
 
 ---
@@ -17,7 +17,7 @@ A Dynamic Island experience for Windows 10 & 11 with a companion Android app for
 ## Installation
 
 ### 1. Windows App (`DyIsland.msix`)
-1. Double-click **`DyIslandDev.cer`** → **Install Certificate...** → **Local Machine** → **Place all certificates in the following store** → **Trusted Root Certification Authorities**.
+1. Double-click **`DyIsland.cer`** → **Install Certificate...** → **Local Machine** → **Place all certificates in the following store** → **Trusted Root Certification Authorities**.
 2. Double-click **`DyIsland.msix`** and click **Install**.
 3. Launch **DyIsland** from the Start Menu.
 
